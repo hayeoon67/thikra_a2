@@ -1,1 +1,275 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حساب طمأنينة | هيا سعود بن مسيعد</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
 
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      background-color: #f6f1ea;
+      color: #1a1a1a;
+      line-height: 1.85;
+    }
+
+    /* شريط التنقل */
+    nav {
+      background-color: rgba(92, 64, 51, 0.96);
+      backdrop-filter: blur(8px);
+      padding: 14px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      border-bottom: 2px solid #c5a059;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    }
+
+    nav a {
+      color: #f6f1ea;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 7px 18px;
+      border-radius: 25px;
+      border: 1px solid transparent;
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: #c5a059;
+      color: #141414;
+      border-color: #e5c687;
+    }
+
+    /* الترويسة */
+    header {
+      background: linear-gradient(145deg, #5c4033 0%, #38241b 100%);
+      color: #f6f1ea;
+      text-align: center;
+      padding: 75px 20px 65px;
+      border-bottom: 4px solid #c5a059;
+      position: relative;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: rgba(197, 160, 89, 0.18);
+      color: #e8cb8e;
+      border: 1px solid #c5a059;
+      padding: 5px 16px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+      letter-spacing: 0.5px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 12px;
+      color: #ffffff;
+    }
+
+    header h1 span {
+      color: #d8b56c;
+    }
+
+    .subtitle {
+      font-size: 1.25rem;
+      font-weight: bold;
+      color: #e8cb8e;
+      margin-bottom: 14px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      max-width: 620px;
+      margin: 0 auto 25px;
+      color: #e8dfd5;
+    }
+
+    /* زر الإنستقرام */
+    .btn-gold {
+      display: inline-block;
+      background: linear-gradient(135deg, #d8b56c, #b58d3d);
+      color: #141414;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 13px 32px;
+      border-radius: 30px;
+      box-shadow: 0 6px 18px rgba(197, 160, 89, 0.35);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 24px rgba(197, 160, 89, 0.5);
+    }
+
+    /* المحتوى الرئيسي */
+    main {
+      max-width: 920px;
+      margin: 35px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background-color: #ffffff;
+      border: 1px solid #e2d6c5;
+      border-top: 3px solid #c5a059;
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 28px;
+      box-shadow: 0 8px 20px rgba(92, 64, 51, 0.06);
+    }
+
+    section h2 {
+      color: #1a1a1a;
+      margin-bottom: 18px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #e5d8c5;
+      font-size: 1.55rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    section h2::before {
+      content: "🌿";
+      font-size: 1.2rem;
+    }
+
+    /* القوائم */
+    ol, ul {
+      padding-right: 22px;
+      margin-top: 12px;
+    }
+
+    li {
+      margin-bottom: 12px;
+      background-color: #faf6f0;
+      padding: 13px 18px;
+      border-radius: 10px;
+      border-right: 4px solid #c5a059;
+      color: #1a1a1a;
+      transition: all 0.25s ease;
+    }
+
+    li:hover {
+      background-color: #f0e6d8;
+      transform: translateX(-5px);
+      border-right-color: #5c4033;
+    }
+
+    .highlight {
+      font-weight: bold;
+      color: #5c4033;
+    }
+
+    /* بطاقة الدعوة للمتابعة */
+    .cta-box {
+      background: linear-gradient(135deg, #f3ebe0, #e8dccb);
+      border: 1.5px solid #c5a059;
+      text-align: center;
+    }
+
+    .handle {
+      display: inline-block;
+      direction: ltr;
+      background-color: #3d2a21;
+      color: #d8b56c;
+      padding: 8px 22px;
+      border-radius: 25px;
+      font-weight: bold;
+      margin: 14px 0 22px;
+      font-size: 1.1rem;
+      letter-spacing: 0.5px;
+      border: 1px solid #c5a059;
+    }
+
+    /* التذييل */
+    footer {
+      background-color: #38241b;
+      color: #f6f1ea;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 45px;
+      border-top: 3px solid #c5a059;
+    }
+
+    footer p {
+      margin: 6px 0;
+      font-size: 0.95rem;
+    }
+
+    footer strong {
+      color: #e2c27f;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#goals">أهداف الحساب</a>
+    <a href="#content">محتوى الحساب</a>
+    <a href="#follow">تابعني</a>
+  </nav>
+
+  <header id="home">
+    <div class="badge">✨ مساحتي الدعوية على إنستقرام</div>
+    <h1>حساب <span>طمأنينة</span> 🌿</h1>
+    <div class="subtitle">| صدقة جارية لي ولوالديّ وللمسلمين.. أثَرٌ يبقى وأجرٌ يُرتجى |</div>
+    <p>أهلاً بكم في مساحتي الدعوية على إنستقرام، حيث الكلمة الطيبة، الأذكار اليومية، والآيات الكريمة التي تملأ القلب طمأنينة وراحة.</p>
+    <a href="https://www.instagram.com/thikra_a2?fqnt=enR2Y2tqaWdqaGE1" target="_blank" class="btn-gold">تابعني على إنستقرام</a>
+  </header>
+
+  <main>
+    <section id="goals">
+      <h2>أهداف الحساب ورسالته</h2>
+      <ol>
+        <li><span class="highlight">صدقة جارية:</span> نشر الخير والآيات الكريمة والأدعية بنية الأجر لي ولوالديّ ولجميع المسلمين.</li>
+        <li><span class="highlight">طمأنينة القلوب:</span> تذكير يومي بذكر الله، الاستغفار، والسنن النبوية لتعزيز السكينة والراحة.</li>
+        <li><span class="highlight">أثرٌ يبقى:</span> تقديم محتوى ديني نافع وهادف، يُذكّر الغافل ويُثبّت الحائر ويدعو للخير.</li>
+        <li><span class="highlight">كلمة طيبة:</span> نشر الأدعية المأثورة والخواطر الإيمانية التي تلامس القلوب.</li>
+      </ol>
+    </section>
+
+    <section id="content">
+      <h2>ماذا ستجد داخل الحساب؟</h2>
+      <ul>
+        <li><span class="highlight">أذكار الصباح والمساء:</span> منشورات وستوريات يومية للتذكير بالأذكار والورد اليومي.</li>
+        <li><span class="highlight">تلاوات قرآنية وتدبّر:</span> آيات عطرة ومقاطع تلاوات تريح النفوس.</li>
+        <li><span class="highlight">أدعية مأثورة:</span> أدعية من الكتاب والسنة لمختلف الأوقات والمواقف.</li>
+        <li><span class="highlight">بطاقات وتذكير بالسنن:</span> تذكير بسنن يوم الجمعة، صيام التطوع، وأذكار النوم والاستيقاظ.</li>
+      </ul>
+    </section>
+
+    <section id="follow" class="cta-box">
+      <h2>انضم إلينا في رحلة الذكر والطمأنينة</h2>
+      <p>يسعدني متابعتكم ودعمكم لنشر الخير والمحتوى الهادف عبر حسابي:</p>
+      <div class="handle">@thikra_a2</div><br>
+      <a href="https://www.instagram.com/thikra_a2?fqnt=enR2Y2tqaWdqaGE1" target="_blank" class="btn-gold">الانتقال إلى حساب إنستقرام</a>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>إعداد الطالبة:</strong> هيا سعود بن مسيعد</p>
+    <p><strong>إشراف المعلمة:</strong> هدى العتيبي</p>
+    <p>جميع الحقوق محفوظة &copy; 2026 | مشروع مادة التقنية الرقمية</p>
+  </footer>
+
+</body>
+</html>
